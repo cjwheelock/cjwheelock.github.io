@@ -140,7 +140,7 @@ h2 { font-size: clamp(2rem, 4.6vw, 3.25rem); line-height: 1.05; font-weight: 650
 .hero-sub { margin-top: 1rem; }
 .about { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(3rem, 6vw, 4.5rem); }
 .about-photo { margin: 0; }
-.about-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 18px; }
+.about-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border-radius: 18px; }
 .about-photo figcaption { margin-top: 0.5rem; color: var(--ink-soft); font-size: 0.95rem; }
 .about-body h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
 .hl { margin: 1.25rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.7rem; font-size: 1.15rem; line-height: 1.45; }
