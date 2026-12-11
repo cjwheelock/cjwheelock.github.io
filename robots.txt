@@ -8,3 +8,4 @@ Disallow: /siro/
 Disallow: /dualentry/
 Disallow: /langchain/
 Disallow: /cognition/
+Disallow: /scuba/
