@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Customer health dashboard (mock) · CJ Wheelock for Scuba</title>
+<meta name="description" content="A mock customer health dashboard CJ Wheelock built for his Scuba application. All data is sample data.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2310203f'/%3E%3Ctext x='32' y='41' font-family='Arial, sans-serif' font-size='25' font-weight='700' text-anchor='middle' fill='%23f2f5f7'%3ECJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../scuba.css?v=1">
+<link rel="stylesheet" href="dashboard.css?v=1">
+</head>
+<body class="locked dash">
+
+<div class="gate" id="gate">
+  <div class="gate-card">
+    <div class="gate-mark" aria-hidden="true">CJ</div>
+    <h1>Customer health dashboard</h1>
+    <p>Part of CJ Wheelock’s application page for the Scuba team. Enter the password to open it.</p>
+    <form id="gate-form" autocomplete="off">
+      <label for="pw" class="sr">Password</label>
+      <input id="pw" type="password" placeholder="Password" autofocus>
+      <button type="submit">Open the page</button>
+    </form>
+    <div class="gate-error" id="gate-error" role="alert"></div>
+  </div>
+</div>
+
+<div class="page" id="page">
+  <header class="dbar">
+    <a class="dbar-back" href="../">&larr; Back to CJ’s page</a>
+    <span class="dbar-title">Customer health <span class="dbar-sub">mock for Scuba</span></span>
+    <span class="sample-pill" title="Every account, number and quote on this page is invented">Sample data</span>
+  </header>
+  <div class="sample-bar" role="note">
+    <strong>Everything here is sample data.</strong> I invented the accounts, people, numbers and quotes to show how the view works. None of it is Scuba’s real data.
+  </div>
+
+  <main class="dmain">
+    <section class="d-intro">
+      <h1>Who is thriving, who is drifting, and what I’m doing about it.</h1>
+      <p>This is the view I’d open every Monday. It joins product usage with what customers say on calls and in messages, so each account has a status, a reason and a next step.</p>
+      <nav class="d-nav" aria-label="Sections">
+        <a href="#glance">This week</a>
+        <a href="#accounts">Accounts</a>
+        <a href="#funnel">Onboarding</a>
+        <a href="#voice">Voice of customer</a>
+        <a href="#risk">At risk</a>
+        <a href="#actions">My week</a>
+      </nav>
+    </section>
+
+    <section class="d-sec" id="glance">
+      <div class="d-head"><h2>This week at a glance</h2><span class="d-meta">Week of Dec 7 · sample</span></div>
+      <div class="kpis" id="kpis"></div>
+    </section>
+
+    <section class="d-sec" id="accounts">
+      <div class="d-head"><h2>Account health</h2><span class="d-meta" id="acct-count"></span></div>
+      <div class="filters">
+        <div class="chips" id="chips" role="group" aria-label="Filter by status"></div>
+        <label class="sr" for="q">Filter accounts</label>
+        <input id="q" type="search" placeholder="Filter by company, stage or next action">
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl" id="tbl">
+          <thead>
+            <tr>
+              <th scope="col">Company</th><th scope="col">Stage</th><th scope="col">Health</th><th scope="col" class="num-col">Score</th>
+              <th scope="col" class="num-col">Capturers / wk</th><th scope="col" class="num-col">Collections</th>
+              <th scope="col">Agents</th><th scope="col">Exec</th><th scope="col">Last touch</th><th scope="col">Next action</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="empty" id="empty" hidden>No accounts match that filter.</p>
+      </div>
+      <p class="d-foot">Select a company to see its score breakdown, recent activity and what they said. Capturers / wk is people who made a Capture this week. Collections are shared ones. Agents means at least one agent is connected through MCP. Score is out of 100.</p>
+    </section>
+
+    <section class="d-sec" id="funnel">
+      <div class="d-head"><h2>Onboarding funnel</h2><span class="d-meta">Sample cohort of 240 signups</span></div>
+      <div class="funnel" id="funnel-bars"></div>
+      <p class="callout" id="funnel-call"></p>
+    </section>
+
+    <section class="d-sec" id="voice">
+      <div class="d-head"><h2>Voice of customer</h2><span class="d-meta">Calls, Slack, email and support · this week</span></div>
+      <div class="voice">
+        <div>
+          <h3>What they said</h3>
+          <ul class="feed" id="feed"></ul>
+        </div>
+        <div>
+          <h3>Themes this week</h3>
+          <ol class="themes" id="themes"></ol>
+          <p class="d-foot">This list goes to product every Friday, ranked by how often I heard each thing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-sec" id="risk">
+      <div class="d-head"><h2>At risk, and why</h2><span class="d-meta">Sample</span></div>
+      <div class="risk-grid">
+        <div>
+          <h3>Accounts to save</h3>
+          <ul class="risk-list" id="risk-list"></ul>
+        </div>
+        <div>
+          <h3>Why teams aren’t converting to paid</h3>
+          <ol class="reasons" id="reasons"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-sec" id="actions">
+      <div class="d-head"><h2>What I’d do this week</h2><span class="d-meta">From the data above</span></div>
+      <ol class="todo" id="todo"></ol>
+    </section>
+
+    <section class="d-sec d-build">
+      <h3><span class="tag tag-intent">Intent</span> How I’d build the real one</h3>
+      <p>Usage data per team sits next to call transcripts, Slack threads, emails and support tickets. AI tags each one by account, theme and sentiment and writes it back to one place, so nothing lives only in my head. Where I can, I’d keep it in Scuba itself as a Collection per customer, so the whole team and their agents can ask it questions.</p>
+    </section>
+  </main>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-name" hidden>
+    <div class="dr-top">
+      <div>
+        <p class="dr-kicker">Sample account</p>
+        <h2 id="dr-name"></h2>
+        <p class="dr-meta" id="dr-meta"></p>
+      </div>
+      <button type="button" class="dr-close" id="dr-close" aria-label="Close account details">Close</button>
+    </div>
+    <div class="dr-body" id="dr-body"></div>
+  </aside>
+</div>
+
+<script src="../scuba.js?v=1"></script>
+<script src="dashboard.js?v=1"></script>
+</body>
+</html>

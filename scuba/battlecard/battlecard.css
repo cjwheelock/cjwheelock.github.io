@@ -1,0 +1,64 @@
+/* Battle doc: builds on ../scuba.css tokens */
+.back { font-weight: 600; text-decoration: none; }
+.back:hover { text-decoration: underline; }
+.bd section { padding-inline: max(1.25rem, calc((100% - 70rem) / 2)); }
+.bd-hero { padding-block: clamp(1.5rem, 4vw, 3rem) clamp(2rem, 4vw, 3rem); }
+.bd-hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1; font-weight: 750; letter-spacing: -0.03em; }
+.bd-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.75rem; }
+.bd-nav a { padding: 0.4rem 0.85rem; border: 1.5px solid var(--ink); border-radius: 999px; color: var(--ink); font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+.bd-nav a:hover { background: var(--ink); color: var(--white); }
+.bd-sec { padding-block: clamp(2.5rem, 6vw, 4.5rem); background: var(--white); scroll-margin-top: 1rem; }
+.bd-sec.alt { background: var(--paper); }
+.bd-sec h2 { font-size: clamp(1.7rem, 3.6vw, 2.6rem); max-width: 26ch; }
+.bd-sec h2.small { font-size: 1.4rem; }
+.bd-sec h3 { font-size: 1.2rem; font-weight: 650; line-height: 1.25; }
+.bd-sec h3.sub { margin-top: 2.5rem; font-size: 1.35rem; }
+.bd mark { font-size: 0.72em; vertical-align: 0.1em; }
+.lede-wide { max-width: 56rem; }
+
+.pitch { margin-top: 1.75rem; padding: clamp(1.5rem, 4vw, 2.5rem); background: var(--deep); color: var(--white); border-radius: 18px; }
+.pitch-line { font-family: var(--display); font-weight: 650; font-size: clamp(1.4rem, 3vw, 2.1rem); line-height: 1.2; letter-spacing: -0.015em; max-width: 30ch; }
+
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.card { padding: 1.4rem 1.5rem; background: var(--white); border: 1px solid var(--line); border-radius: 14px; }
+.bd-sec:not(.alt) .card { background: var(--paper); }
+.card.hi { border: 2px solid var(--ink); }
+.card p { margin-top: 0.6rem; }
+.card ul, .sw ul { margin: 0.8rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.45rem; }
+
+.rows { margin-top: 1.25rem; border-top: 1px solid var(--line); }
+.r { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1.5rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.r b { font-family: var(--display); font-size: 1.1rem; font-weight: 650; }
+.cost { margin-top: 1.75rem; max-width: 56rem; padding-left: 1rem; border-left: 4px solid var(--marker); font-size: 1.1rem; }
+
+.obj { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.75rem; }
+.o { padding: 1.4rem 1.5rem; background: var(--paper); border-radius: 14px; border-left: 5px solid var(--ink); }
+.o p { margin-top: 0.6rem; }
+
+.tbl-wrap { margin-top: 1.5rem; overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--white); }
+.tbl { width: 100%; min-width: 46rem; border-collapse: collapse; font-size: 1rem; line-height: 1.45; }
+.tbl th, .tbl td { padding: 0.9rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.tbl thead th { background: var(--ink); color: var(--white); font-weight: 600; font-size: 0.92rem; }
+.tbl tbody th { font-family: var(--display); font-weight: 650; width: 22%; }
+.tbl tbody tr:last-child th, .tbl tbody tr:last-child td { border-bottom: 0; }
+
+.swot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.75rem; }
+.sw { padding: 1.4rem 1.5rem; border-radius: 14px; background: var(--paper); border-top: 6px solid var(--ink); }
+.sw.s { border-top-color: var(--kelp); }
+.sw.w { border-top-color: #b4532a; }
+.sw.o2 { border-top-color: #2a5fb4; }
+.sw.t { border-top-color: #a3271d; }
+
+.plays { margin: 1.75rem 0 0; padding: 0; list-style: none; counter-reset: p; display: grid; gap: 0.75rem; max-width: 60rem; }
+.plays li { counter-increment: p; position: relative; padding: 1.1rem 1.25rem 1.1rem 4rem; background: var(--white); border: 1px solid var(--line); border-radius: 14px; font-size: 1.08rem; }
+.plays li::before { content: counter(p); position: absolute; left: 1.25rem; top: 0.95rem; font-family: var(--display); font-weight: 750; font-size: 1.6rem; line-height: 1.2; }
+
+.src { margin: 1rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
+.fine { margin-top: 1.5rem; max-width: 44rem; color: var(--ink-soft); }
+.back-row { margin-top: 2rem; }
+
+@media (max-width: 860px) {
+  .grid3, .grid2, .obj, .swot { grid-template-columns: 1fr; }
+  .r { grid-template-columns: 1fr; gap: 0.35rem; }
+}

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Scuba battle doc, by CJ Wheelock</title>
+<meta name="description" content="A go-to-market battle doc for Scuba, written by CJ Wheelock from public sources.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2310203f'/%3E%3Ctext x='32' y='41' font-family='Arial, sans-serif' font-size='25' font-weight='700' text-anchor='middle' fill='%23f2f5f7'%3ECJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../scuba.css?v=3">
+<link rel="stylesheet" href="battlecard.css?v=1">
+</head>
+<body class="locked">
+
+<div class="gate" id="gate">
+  <div class="gate-card">
+    <div class="gate-mark" aria-hidden="true">CJ</div>
+    <h1>Scuba battle doc</h1>
+    <p>Part of CJ Wheelock’s application page for the Scuba team. Enter the password to read it.</p>
+    <form id="gate-form" autocomplete="off">
+      <label for="pw" class="sr">Password</label>
+      <input id="pw" type="password" placeholder="Password" autofocus>
+      <button type="submit">Open the page</button>
+    </form>
+    <div class="gate-error" id="gate-error" role="alert"></div>
+  </div>
+</div>
+
+<div class="page" id="page">
+  <header class="top">
+    <a class="back" href="../">← Back to CJ’s page</a>
+    <span class="top-for">Scuba battle doc · v0</span>
+  </header>
+
+  <main class="bd">
+    <section class="bd-hero">
+      <h1>Scuba battle doc</h1>
+      <p class="lede lede-wide">Who to win first, how to pitch them, and how to answer “why can’t we just build this?” I wrote it from your public material in an afternoon. Facts are yours. Where I’m guessing, it’s marked <mark>My read</mark>.</p>
+      <nav class="bd-nav" aria-label="Sections">
+        <a href="#pitch">The pitch</a>
+        <a href="#icp">Who to win first</a>
+        <a href="#today">What they do today</a>
+        <a href="#enterprise">Why Scuba, for an enterprise</a>
+        <a href="#build">Why not build it</a>
+        <a href="#field">The field</a>
+        <a href="#swot">SWOT</a>
+        <a href="#plays">First plays</a>
+      </nav>
+    </section>
+
+    <section class="bd-sec" id="pitch">
+      <h2>The pitch, to someone who has never heard of Scuba</h2>
+      <div class="pitch">
+        <p class="pitch-line">“Everyone on your team got faster with AI. The team didn’t. Scuba is the shared memory that gets your people and your agents working from the same context.”</p>
+      </div>
+      <div class="grid3">
+        <div class="card">
+          <h3>The problem</h3>
+          <p>Each person has their own tabs, prompts and chat history. Good ideas and hard lessons stay in one head. Agents give the same generic answer your competitors get.</p>
+        </div>
+        <div class="card">
+          <h3>What Scuba does</h3>
+          <p>Capture anything in one tap. Scuba organizes it into shared Collections, briefs the team on what changed, and feeds that context to Claude, ChatGPT, Cursor and Slack.</p>
+        </div>
+        <div class="card">
+          <h3>The line that lands</h3>
+          <p>Noah’s: the models aren’t intelligence bound, they’re context constrained. Scuba aims to be the <b>1% of AI spend that makes the other 99% pay off</b>.</p>
+        </div>
+      </div>
+      <h3 class="sub">Three versions, by who is listening</h3>
+      <div class="rows">
+        <div class="r"><b>Founder or CEO</b><p>“You’re paying for AI seats and getting individual speed. Scuba turns that into company speed: one place where strategy, customer feedback and decisions stay current, and every agent reads from it.”</p></div>
+        <div class="r"><b>Head of product or engineering</b><p>“Your coding agents don’t know why you killed that feature in March. Put the decisions and the research in a Collection once, and Cursor and Claude start from it every time.”</p></div>
+        <div class="r"><b>Chief of staff or ops lead</b><p>“The wiki is stale and the all-hands is too slow. Scuba keeps itself current from what people capture, and sends a daily briefing on what changed.”</p></div>
+      </div>
+    </section>
+
+    <section class="bd-sec alt" id="icp">
+      <h2>Who to win first</h2>
+      <div class="grid2">
+        <div class="card">
+          <h3>What’s public</h3>
+          <ul>
+            <li>Six-month private beta with <b>hundreds of smaller teams</b>.</li>
+            <li><b>1,000+ companies</b> signed up in the first month after launch.</li>
+            <li>Use cases you’ve named: product development, launches, customer feedback, company strategy, new-market exploration.</li>
+            <li>Power users include investors and founders sharing Collections across companies.</li>
+            <li>Free while you work out pricing. Limited access, opened in waves.</li>
+          </ul>
+        </div>
+        <div class="card hi">
+          <h3>The first ICP <mark>My read</mark></h3>
+          <ul>
+            <li><b>Company:</b> venture-backed, AI-native product teams of 10 to 200 people.</li>
+            <li><b>Already paying for:</b> Claude or ChatGPT seats plus Cursor. They feel the context problem daily.</li>
+            <li><b>Champion:</b> founder, head of product, chief of staff or an engineering lead.</li>
+            <li><b>Trigger:</b> a launch, a new market, a wave of new hires, or rolling out coding agents.</li>
+            <li><b>First project:</b> one messy launch or customer relationship, not “the whole company.”</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <h3>Second wave <mark>My read</mark></h3>
+          <ul>
+            <li><b>Investor and advisor networks.</b> One partner sharing a Collection with twenty founders is twenty warm introductions.</li>
+            <li><b>One team inside a larger company.</b> Land with a product or strategy team, expand from there.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Not yet <mark>My read</mark></h3>
+          <ul>
+            <li><b>Company-wide enterprise rollouts.</b> Security review, admin controls and procurement will ask for things I can’t see publicly yet.</li>
+            <li><b>Teams with no AI habit.</b> If nobody is prompting daily, there’s no context problem to feel.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="bd-sec" id="today">
+      <h2>What they do today</h2>
+      <p class="lede lede-wide">Scuba rarely replaces a product. It replaces a habit. These are the habits.</p>
+      <div class="rows">
+        <div class="r"><b>Slack threads and DMs</b><p>Context lives for a day, then scrolls away. The decision is in there somewhere.</p></div>
+        <div class="r"><b>The wiki nobody updates</b><p>Notion or Confluence holds what someone took time to write down. It was right in the spring.</p></div>
+        <div class="r"><b>Personal ChatGPT and Claude projects</b><p>Each person builds their own memory. None of it is shared, and it doesn’t travel between tools.</p></div>
+        <div class="r"><b>Forty open tabs and a screenshots folder</b><p>The research happened. Only one person can find it.</p></div>
+        <div class="r"><b>Meeting notes and transcripts</b><p>Recorded, summarized, never read again.</p></div>
+        <div class="r"><b>Pasting context into every prompt</b><p>The same background, typed again, slightly differently, by everyone.</p></div>
+      </div>
+      <p class="cost"><b>The cost to name on a call:</b> the same question answered five times, agents producing generic work, and lessons that leave when a person does.</p>
+    </section>
+
+    <section class="bd-sec alt" id="enterprise">
+      <h2>“I’m an enterprise. Why should I use Scuba?”</h2>
+      <div class="grid3">
+        <div class="card">
+          <h3>Your AI spend isn’t compounding</h3>
+          <p>Thousands of seats, each starting from a blank prompt. Shared context is what turns individual output into company output.</p>
+        </div>
+        <div class="card">
+          <h3>It’s neutral across models</h3>
+          <p>Scuba connects to Claude, ChatGPT, Cursor and Slack through MCP. Your context isn’t locked inside one vendor’s memory.</p>
+        </div>
+        <div class="card">
+          <h3>It captures what search can’t</h3>
+          <p>Enterprise search indexes documents of record. Scuba holds the judgment around them: what was tried, what was decided, and why.</p>
+        </div>
+      </div>
+      <p class="cost"><b>How I’d sell it today:</b> start with one team and one project, prove it in 30 days, then expand. <mark>My read</mark> A company-wide deal needs a security and admin story I’d want to build with you first.</p>
+    </section>
+
+    <section class="bd-sec" id="build">
+      <h2>“Why can’t we do this in-house?”</h2>
+      <div class="obj">
+        <div class="o"><h3>“We’ll stand up our own RAG pipeline and MCP server.”</h3><p>You can build retrieval. The hard parts are everything around it: capture people actually use, organizing without manual upkeep, staying current, permissions, and a daily briefing. That’s a product team’s full-time job, for something that should cost about 1% of your AI budget.</p></div>
+        <div class="o"><h3>“We already have Notion or Confluence.”</h3><p>Those store what someone sat down and wrote. Scuba captures as people work, from a tab, a screenshot, a Slack thread or a voice note, and keeps the Collection current without anyone editing it.</p></div>
+        <div class="o"><h3>“We already have Glean.”</h3><p>Keep it. Search finds what’s already in your systems. Scuba holds what never makes it into a system. <mark>My read</mark> They’re complements, and MCP lets agents use both.</p></div>
+        <div class="o"><h3>“ChatGPT and Claude have memory and projects now.”</h3><p>Per person, and per vendor. Scuba is shared across the team and works in whichever tool each person prefers.</p></div>
+        <div class="o"><h3>“Not another tool.”</h3><p>It isn’t another destination. It’s a browser extension, @Scuba in Slack, and a connection inside the AI tools they already open.</p></div>
+        <div class="o"><h3>“I don’t want everything shared with everyone.”</h3><p>Captures start with the person. Sharing into a Collection is a choice, and Collections can be private-edit. <mark>My read</mark> A one-page security and privacy brief is the first asset I’d write, because this comes up on every serious call.</p></div>
+      </div>
+    </section>
+
+    <section class="bd-sec alt" id="field">
+      <h2>The field</h2>
+      <p class="lede lede-wide">Mostly complements. The real competitor is “we’ll get to it.” <mark>My read</mark> throughout.</p>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Alternative</th><th>What it’s for</th><th>Where Scuba wins</th><th>Where it wins</th></tr></thead>
+          <tbody>
+            <tr><th>Glean</th><td>Enterprise search across systems of record.</td><td>Captures unstructured, in-the-moment context. Works for a 20-person team on day one.</td><td>Large enterprises, deep connectors, permissions, years of head start.</td></tr>
+            <tr><th>Notion AI</th><td>AI inside the workspace where docs live.</td><td>Doesn’t need everything to live in one suite. No manual upkeep.</td><td>Teams already all-in on Notion.</td></tr>
+            <tr><th>ChatGPT and Claude memory, projects, company knowledge</th><td>Context inside one assistant.</td><td>Shared across the team and across vendors.</td><td>Zero setup. Already paid for.</td></tr>
+            <tr><th>Slack AI</th><td>Summaries and search over Slack.</td><td>Covers what happens outside Slack: tabs, docs, voice, agents.</td><td>Bundled, and Slack is where the team already talks.</td></tr>
+            <tr><th>Meeting notetakers</th><td>Capture what was said in meetings.</td><td>Meetings are one input. Scuba joins them with everything else.</td><td>Fully automatic capture, no habit needed.</td></tr>
+            <tr><th>Build it yourself</th><td>A custom context store and MCP server.</td><td>Ready now, consumer-grade capture, no team to staff.</td><td>Total control, for companies with engineers to spare.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bd-sec" id="swot">
+      <h2>SWOT</h2>
+      <div class="swot">
+        <div class="sw s">
+          <h3>Strengths</h3>
+          <ul>
+            <li>Founders who built Slack’s product and have shipped together since 2011.</li>
+            <li>$34M from Accel and IVP, and years of runway.</li>
+            <li>1,000+ companies signed up in month one.</li>
+            <li>Capture on every surface: Mac, Windows, iPhone, browser.</li>
+            <li>Model-neutral through MCP.</li>
+            <li>Angels who run the companies you want as customers.</li>
+          </ul>
+        </div>
+        <div class="sw w">
+          <h3>Weaknesses</h3>
+          <ul>
+            <li>No pricing yet, so no proof of willingness to pay.</li>
+            <li>Capture is a habit. Without it, the Collection is empty.</li>
+            <li>No public customer stories or usage numbers.</li>
+            <li>No public security or compliance story.</li>
+            <li>Ten people. One GTM hire covers every customer touchpoint.</li>
+          </ul>
+        </div>
+        <div class="sw o2">
+          <h3>Opportunities</h3>
+          <ul>
+            <li>Every company rolling out agents hits the context wall.</li>
+            <li>MCP is distribution: Scuba shows up inside tools people already use.</li>
+            <li>One champion becomes a team, then a company.</li>
+            <li>Investor and advisor Collections spread across portfolios.</li>
+            <li>“1% of AI spend” gives buyers a budget line to put it on.</li>
+          </ul>
+        </div>
+        <div class="sw t">
+          <h3>Threats</h3>
+          <ul>
+            <li>Glean and Notion are well funded and already in the account.</li>
+            <li>Model vendors keep adding memory and company knowledge.</li>
+            <li>Single-player use that never becomes team use.</li>
+            <li>Fear of locking context into one more platform.</li>
+            <li>Being seen as a vitamin. The press has already asked the question.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="bd-sec alt" id="plays">
+      <h2>The first five plays I’d run</h2>
+      <ol class="plays">
+        <li><b>“Bring your messiest project.”</b> Every onboarding starts with one real launch or customer, loaded in the first session. Value in the first hour, not the first month.</li>
+        <li><b>Exec first, then the team.</b> Get the leader capturing for a week, then invite the team into a Collection that already has something worth reading.</li>
+        <li><b>Agents on day one.</b> Connect Claude, ChatGPT or Cursor during onboarding. The first answer grounded in their own context is the moment it clicks.</li>
+        <li><b>One customer story a month.</b> Named team, specific project, before and after. It answers “vitamin or painkiller” better than any pitch.</li>
+        <li><b>Pricing discovery on every call.</b> Ask what they’d pay and what budget it comes from, and log it, so pricing is decided on evidence.</li>
+      </ol>
+    </section>
+
+    <section class="bd-sec" id="sources">
+      <h2 class="small">Sources</h2>
+      <ul class="src">
+        <li><a href="https://scuba.app/blog/introducing-scuba" target="_blank" rel="noopener noreferrer">Introducing Scuba</a>, your launch post</li>
+        <li><a href="https://jobs.gem.com/scuba/am9icG9zdDpukBqK7mkHx7z8KrHC3z6L" target="_blank" rel="noopener noreferrer">Founding GTM Lead</a>, your job posting</li>
+        <li><a href="https://www.businesswire.com/news/home/20261013856517/en/Scuba-Emerges-from-Stealth-with-$34M-to-Build-the-Shared-Context-Engine-for-Teams-and-Their-Agents" target="_blank" rel="noopener noreferrer">Launch announcement</a>, Business Wire</li>
+        <li><a href="https://www.upstartsmedia.com/p/exclusive-slack-alums-launch-scuba" target="_blank" rel="noopener noreferrer">Slack Alums Launch Scuba</a>, Upstarts Media</li>
+        <li><a href="https://siliconangle.com/2026/10/13/scuba-launches-with-34m-to-help-teams-and-ai-agents-manage-business-data/" target="_blank" rel="noopener noreferrer">Scuba launches with $34M</a>, SiliconANGLE</li>
+      </ul>
+      <p class="fine">I haven’t used Scuba yet, so product details come from what you’ve published. I’d expect to rewrite half of this in my first week.</p>
+      <p class="back-row"><a class="back" href="../">← Back to CJ’s page</a></p>
+    </section>
+  </main>
+</div>
+
+<script src="../scuba.js?v=1"></script>
+</body>
+</html>
