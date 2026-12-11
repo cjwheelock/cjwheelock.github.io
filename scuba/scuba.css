@@ -48,7 +48,8 @@ h2 { font-size: clamp(2rem, 4.6vw, 3.25rem); line-height: 1.05; font-weight: 650
 /* Hero */
 .hero { padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(3rem, 7vw, 5rem); }
 .hero-role { display: inline-block; padding: 0.3rem 0.8rem; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; font-size: 0.95rem; }
-.hero h1 { margin-top: 1.5rem; max-width: 19ch; font-size: clamp(2.5rem, 7.2vw, 5.6rem); line-height: 0.98; font-weight: 750; letter-spacing: -0.03em; }
+.hero h1 { margin-top: 0; max-width: none; font-size: clamp(1.6rem, 2.9vw, 2.2rem); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; text-wrap: pretty; }
+.hero h1 span { display: block; }
 .hero-sub { max-width: 42rem; margin-top: 1.75rem; font-size: clamp(1.15rem, 1.9vw, 1.4rem); line-height: 1.5; color: var(--ink-soft); }
 .hero-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: clamp(2.5rem, 5vw, 4rem) 0 0; border-top: 2px solid var(--ink); }
 .hero-stats > div { padding: 1.1rem 1.25rem 0 0; }
