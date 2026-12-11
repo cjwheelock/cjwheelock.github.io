@@ -163,3 +163,4 @@ h2 { font-size: clamp(2rem, 4.6vw, 3.25rem); line-height: 1.05; font-weight: 650
   .about-photo { max-width: 260px; }
   .row { grid-template-columns: 1fr; }
 }
+.lede-wide { max-width: none; }
