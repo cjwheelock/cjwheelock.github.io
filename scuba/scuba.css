@@ -63,7 +63,7 @@ button,a,summary{touch-action:manipulation}
 .sample:hover .mock{transform:rotate(-4deg) translateY(-.2rem)}
 .ruled{display:grid;grid-template-columns:31% 1fr;gap:8%;border-top:1px solid var(--rule);padding-block:clamp(2.5rem,4.8vw,4rem)}
 .proof{margin-top:clamp(2.5rem,4.8vw,4rem)}
-.ruled h2{margin-top:.75rem}
+.ruled h2{margin-top:0}
 .evidence,.plan .muted,.weeks p{font-size:1.1rem;color:var(--muted);text-wrap:pretty}
 .evidence strong,.weeks strong{color:var(--ink)}
 .evidence p+p,.plan .muted{margin-top:1rem}
