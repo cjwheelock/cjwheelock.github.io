@@ -241,7 +241,7 @@
       const body = new FormData(); body.append("application", JSON.stringify({ ...values, id: attempt.id }));
       if (photo) body.append("selfie", photo, "selfie.jpg");
       const controller = new AbortController(); timeout = setTimeout(() => controller.abort(), 25000);
-      const response = await fetch("https://ofcgfocrhhjoinxfvklq.supabase.co/functions/v1/wife-application", { method: "POST", headers: { Authorization: "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9mY2dmb2NyaGhqb2lueGZ2a2xxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDU5Nzc0MzksImV4cCI6MjA2MTU1MzQzOX0.TCimevgvbltuWcl6_XIKZiQn06C02S1gYhht8ue3b28", apikey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9mY2dmb2NyaGhqb2lueGZ2a2xxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDU5Nzc0MzksImV4cCI6MjA2MTU1MzQzOX0.TCimevgvbltuWcl6_XIKZiQn06C02S1gYhht8ue3b28" }, body, signal: controller.signal, credentials: "omit", referrerPolicy: "no-referrer" });
+      const response = await fetch("https://ofcgfocrhhjoinxfvklq.supabase.co/functions/v1/wife-application", { method: "POST", headers: { apikey: "sb_publishable_jkESBWtXYd5AwqKtqpnuSw_W81ZDFPo" }, body, signal: controller.signal, credentials: "omit", referrerPolicy: "no-referrer" });
       const receipt = await response.json();
       if (!response.ok || receipt.submitted !== true || receipt.id !== attempt.id) throw new Error(receipt.error || "unavailable");
       document.querySelector("#submitted-result").hidden = false;
