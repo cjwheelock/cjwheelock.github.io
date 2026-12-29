@@ -10,6 +10,7 @@
       try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
       unlock();
       window.scrollTo(0, 0);
+      try { window.recordScubaUnlock(); } catch (e) {}
     } else {
       var card = document.querySelector(".gate-card");
       document.getElementById("gate-error").textContent = "That password isn't right. Check the one in my note and try again.";
